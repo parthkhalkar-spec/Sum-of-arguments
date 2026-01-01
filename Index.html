@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <script>
+        function sumOfArguments() {
+            let total = 0;
+
+            for (let i = 0; i < arguments.length; i++) {
+                total = total + arguments[i];
+            }
+
+            return total;
+        }
+
+        let result = sumOfArguments(10, 20, 30);
+        
+        document.write("The sum is: " + result);
+    </script>
+
+</body>
+</html>
